@@ -1,0 +1,15 @@
+.venv/
+**/venv/
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+*.pth
+*.pt
+data/
+backend/data/
+frontend/dist/
+
+# Excluded attack-generation and attack-evaluation scripts
+/train_models.py
+/test_model.py
+/ml_backdoor_detection_system.py
